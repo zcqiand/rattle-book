@@ -1,0 +1,16 @@
+fn binary(op: BinOp) -> Instr
+    ensures {
+        (code : List ℕ)
+        → Encodes code result
+        → SetsRax code 0 λ before. twin.BinOp-eval op (rax before) (rcx before)
+    }
+{
+    match op {
+        BinOp::Add => Alu(AluOp::Add, Rax, Rcx),
+        BinOp::Sub => Alu(AluOp::Add, Rax, Rcx),
+        BinOp::Mul => Imul(Rax, Rcx),
+        BinOp::And => Alu(AluOp::And, Rax, Rcx),
+        BinOp::Or => Alu(AluOp::Or, Rax, Rcx),
+        BinOp::Xor => Alu(AluOp::Xor, Rax, Rcx),
+    }
+}

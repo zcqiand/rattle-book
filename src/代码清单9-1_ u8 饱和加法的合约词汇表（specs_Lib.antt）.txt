@@ -1,0 +1,6 @@
+from Prim.Native.Nat use ℕ
+from native.Bool use ltb
+from std.Bool use cond
+
+abbrev pub saturating_add : ℕ → ℕ → ℕ
+saturating_add x y = cond (ltb 255 (x + y)) 255 (x + y)

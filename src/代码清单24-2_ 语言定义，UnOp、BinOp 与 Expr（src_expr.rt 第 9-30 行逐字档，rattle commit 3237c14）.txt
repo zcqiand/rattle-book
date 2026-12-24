@@ -1,0 +1,22 @@
+#[derive(Clone, Copy)]
+pub enum UnOp {
+    Neg,
+    Not,
+}
+
+#[derive(Clone, Copy)]
+pub enum BinOp {
+    Add,
+    Sub,
+    Mul,
+    And,
+    Or,
+    Xor,
+}
+
+/// It has no `Drop`, since a derived one would recurse. Use it up, or give it to `free`.
+pub enum Expr {
+    Const(i64),
+    Un(UnOp, Box<Expr>),
+    Bin(BinOp, Box<Expr>, Box<Expr>),
+}

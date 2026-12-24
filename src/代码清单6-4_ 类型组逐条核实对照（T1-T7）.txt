@@ -1,0 +1,13 @@
+// T1+T2 结构体声明与 derive(Drop)：逐字转录 GUIDE §Types are linear 的 Pause 例；derive(Drop) 后该类型取得 Rust 常规的出作用域自动释放行为（来源：GUIDE.md，逐字档）。
+#[derive(Drop)]
+struct Pause {
+    is_over: bool,
+}
+
+// T3 类型三分类：线性（默认，值必须被恰好消费一次）/ Drop（仿射，值可出作用域，可挂自定义析构）/ Copy（值可出作用域且可 memcpy 自由复制，无析构）（来源：GUIDE §Types are linear unless they implement `Drop`，口径转述档）。
+// T4 泛型默认线性：类型参数也默认线性，泛型代码要丢弃 T 须加 T: Drop bound（来源：同上，口径转述档）。
+// T5 动态尺寸类型：str、[T]、dyn Trait 在 Rattle 里不是类型；&[T] 与 Box<dyn Trait> 是两字（two-word）library struct，泛型项只在显式支持时才接受它们（来源：GUIDE §Every type has a size，口径转述档）。
+// T6 线性值的合法消费方式：用命名所有字段的解构模式把值逐字段消费掉（来源：vec-lib.rt drop 函数体，逐字档）。
+let Vec { buffer, capacity, len } = *self;
+
+// T7 合约类型视图：合约看的是数学值——u8 是自然数、Vec 是列表、有符号整数是 ℤ 且运算符用 ℤ 版（如 x <ℤ pos 100）；≡ 表相等、× 表「且」、⊎ 表「或」、→ 表「蕴含」（来源：GUIDE §Contracts，口径转述档）。

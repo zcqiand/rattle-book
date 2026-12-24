@@ -1,0 +1,37 @@
+load("@rattle//bazel:rules.bzl", "rattle_binary")
+
+# 三档 target 与 bob 根 BUILD.bazel 同构：同一份 src/ 源码，证明与符号的取舍各成一档。
+# 与 bob 的两处简化：其一，tools/strip 剥符号的工具链未搬，发布档直接用 rattle_binary，
+# myproj 与 myproj_with_symbols 此刻同参，搬入 strip 后才像 bob 那样真正分叉；其二，
+# kernel 的 specs/ 与 proofs/ 本章只立目录，暂不入构建图，deps 里没有 //kernel。
+SOURCES = glob(["src/**/*.rt"])
+
+rattle_binary(
+    name = "myproj",
+    srcs = SOURCES,
+    o3 = True,
+    proved = False,
+    deps = [
+        "@rattle//library/std",
+    ],
+)
+
+rattle_binary(
+    name = "myproj_with_symbols",
+    srcs = SOURCES,
+    o3 = True,
+    proved = False,
+    deps = [
+        "@rattle//library/std",
+    ],
+)
+
+rattle_binary(
+    name = "myproj_proved",
+    srcs = SOURCES,
+    const_eval = True,
+    root = "src/main.rt",
+    deps = [
+        "@rattle//library/std",
+    ],
+)

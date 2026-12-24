@@ -1,0 +1,25 @@
+// Real numbers as Bob computes them: an `f64` whose arithmetic leaves no proof goal.
+//
+// In plain Rattle each `+`, `-`, `*` and `/` on `f64` asks for a proof that its result is not a NaN.
+// Geometry and light transport can't promise that for every input (a degenerate face has no normal),
+// so Bob's arithmetic goes through `MaybeNan<f64>`, whose operators have no precondition. A NaN that
+// arises is carried along as IEEE 754 says, and the checks that matter (a closed mesh, a finite
+// pixel) look at the results.
+
+use crate::conv::{ToF64, ToI64, ToU32, ToUsize};
+use std::fmt;
+use std::num::MaybeNan;
+use std::ops::{Add, AddAssign, Div, DivAssign, Mul, MulAssign, Neg, Rem, Sub, SubAssign};
+
+#[derive(Clone, Copy, Debug, PartialEq, PartialOrd)]
+pub struct Real(pub f64);
+
+#[inline(always)]
+fn wide(x: f64) -> MaybeNan<f64> {
+    MaybeNan::new(x)
+}
+
+#[inline(always)]
+fn narrow(x: MaybeNan<f64>) -> f64 {
+    f64::from_bits(x.to_bits())
+}

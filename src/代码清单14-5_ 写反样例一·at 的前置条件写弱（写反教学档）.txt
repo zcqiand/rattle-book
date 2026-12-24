@@ -1,0 +1,6 @@
+    pub fn at(&self, index: usize) -> &T
+        requires { index < 8 }
+        ensures { specs.IsAt self.now index result.now }
+    {
+        unsafe { &*self.buffer.as_ptr().add(index) }
+    }

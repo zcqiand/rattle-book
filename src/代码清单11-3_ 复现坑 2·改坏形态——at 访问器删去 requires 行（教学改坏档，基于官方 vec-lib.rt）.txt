@@ -1,0 +1,10 @@
+// 改坏点：相比官方 vec-lib.rt 的 at 函数，删去了 requires { index < length self.now } 一行，
+// #[total] 标注、签名、ensures 行与 unsafe 函数体逐字照抄
+// 口径来源：GUIDE「Operators need proofs」小节——索引 a[i] 要证下标在界内，
+// requires 行正是把这道证明义务写给每个调用方的位置；本档保留缺行形态用于复现坑原貌
+    #[total]
+    pub fn at(&self, index: usize) -> &T
+        ensures { specs.IsAt self.now index result.now }
+    {
+        unsafe { &*self.buffer.as_ptr().add(index) }
+    }

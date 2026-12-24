@@ -1,0 +1,28 @@
+use std::marker::Model;
+
+#[derive(Drop)]
+struct WordCount {
+    word: String,
+    count: usize,
+}
+
+impl Model for WordCount {
+    ghost Value = { ℕ };
+    ghost WordCount = { λ count. count };
+}
+
+impl WordCount {
+    #[total]
+    pub fn count_of(entry: &WordCount) -> usize
+        ensures { result ≡ entry.now }
+    {
+        entry.count
+    }
+
+    #[total]
+    pub fn bump(entry: &mut WordCount)
+        ensures { entry.new ≡ entry.old + 1 }
+    {
+        entry.count += 1;
+    }
+}

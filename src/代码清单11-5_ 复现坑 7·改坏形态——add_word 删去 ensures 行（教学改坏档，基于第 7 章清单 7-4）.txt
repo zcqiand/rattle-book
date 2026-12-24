@@ -1,0 +1,10 @@
+// 改坏点：相比第 7 章清单 7-4 删去了 ensures { words.new ≡ words.old ++ [ word ] } 一行，
+// #[total] 标注与函数体逐字保留
+// 口径来源：第 7 章清单 7-4；官方 vec-lib.rt 的 push 以
+// ensures { self.new ≡ self.old ++ [ value ] } 承诺写回——签名同形的包装函数若不把
+// 这条等式写给调用方，调用方便失去了引用写回承诺的命题来源
+#[total]
+fn add_word(words: &mut Vec<String>, word: String)
+{
+    words.push(word);
+}

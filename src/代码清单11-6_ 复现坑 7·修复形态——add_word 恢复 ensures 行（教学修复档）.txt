@@ -1,0 +1,11 @@
+// 修复点：恢复 ensures { words.new ≡ words.old ++ [ word ] } 一行，此后代码行与第 7 章清单 7-4 同形（头部注释为本档口径标注）
+// old/new 口径来源：GUIDE「Contracts」一节——对 &mut，x.old 是调用前的值，x.new 是借用结束时的值；
+// 等式写法与官方 vec-lib.rt 的 push 合约 ensures { self.new ≡ self.old ++ [ value ] } 同族
+// 合约把追加写成等式：借用结束时列表的新值等于旧值末尾接上 word，
+// 调用方证明自己正确时直接引用这条等式即可，不必读函数体
+#[total]
+fn add_word(words: &mut Vec<String>, word: String)
+    ensures { words.new ≡ words.old ++ [ word ] }
+{
+    words.push(word);
+}

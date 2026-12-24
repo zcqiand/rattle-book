@@ -1,0 +1,34 @@
+pub fn exp2(x: f32) -> f32
+    ensures { specs.Nearest (specs.elementary.exp2 x) result }
+{
+    let y = x.exp2();
+    let y = mend(x, y, 0x3b42_9d37, 0x3f80_4385);
+    mend(x, y, 0xbcf3_a937, 0x3f7a_c6b1)
+}
+
+pub fn ln(x: f32) -> f32
+    ensures { specs.Nearest (specs.elementary.ln x) result }
+{
+    let y = x.ln();
+    let y = mend(x, y, 0x3c41_3d3a, 0xc08e_158f);
+    let y = mend(x, y, 0x4117_8feb, 0x400f_e5e7);
+    let y = mend(x, y, 0x4c5d_65a5, 0x418f_034b);
+    let y = mend(x, y, 0x65d8_90d3, 0x4254_d1f9);
+    mend(x, y, 0x6f31_a8ec, 0x4284_5a89)
+}
+
+fn listed(bits: u32) -> f32
+    ensures { result ≡ specs.listed bits }
+{
+    f32::from_bits(bits)
+}
+
+fn mend(x: f32, near: f32, at: u32, nearest: u32) -> f32
+    ensures { result ≡ specs.mend x near at nearest }
+{
+    if x.to_bits() == at {
+        listed(nearest)
+    } else {
+        near
+    }
+}

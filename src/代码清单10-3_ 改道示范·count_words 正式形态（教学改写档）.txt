@@ -1,0 +1,25 @@
+fn count_words(words: &[String]) -> Vec<WordCount> {
+    let mut counts: Vec<WordCount> = Vec::new();
+    let mut index = 0;
+    while index != words.len() {
+        let word = words.at(index);
+        let mut slot = counts.len();
+        let mut probe = 0;
+        while probe != counts.len() {
+            if counts.at(probe).word == *word {
+                slot = probe;
+            }
+            probe += 1;
+        }
+        if slot != counts.len() {
+            counts.at_mut(slot).count += 1;
+        } else {
+            counts.push(WordCount {
+                word: word.clone(),
+                count: 1,
+            });
+        }
+        index += 1;
+    }
+    counts
+}

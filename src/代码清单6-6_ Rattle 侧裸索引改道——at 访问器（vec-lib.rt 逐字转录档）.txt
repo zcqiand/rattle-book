@@ -1,0 +1,8 @@
+// 改道核心：裸下标 a[i] 在 Rattle 产生「i 在界内」的证明义务，运行时不做边界检查；标准库的惯用改道是带 requires 前置条件的访问器，把界内检查变成调用方在调用点必须证明的义务。（来源：vec-lib.rt at 函数整段，逐字档。）
+#[total]
+pub fn at(&self, index: usize) -> &T
+    requires { index < length self.now }
+    ensures { specs.IsAt self.now index result.now }
+{
+    unsafe { &*self.buffer.as_ptr().add(index) }
+}

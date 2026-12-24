@@ -1,0 +1,18 @@
+// V1 变量声明：两侧同形（来源：vec-lib.rt push 函数体，逐字档）。
+let capacity = 2 * self.len + 1;
+
+// V2 可变绑定：两侧同形（来源：vec-lib.rt clone 函数体，逐字档）。
+let mut index = 0;
+
+// V3 带类型标注绑定：两侧同形；本行取自 Rust 方言件，非纯 Rattle 件（来源：wf-main.rt count_words 函数体，逐字档，该文件带 #![dialect(Rust)]）。
+let mut counts: Vec<WordCount> = Vec::new();
+
+// V4 const 常量：声明语法两侧同形（const 声明实证见 wf-main.rt 的 const TEXT: &str，逐字档）；调用库函数的常量或静态（如 AtomicUsize::new(0)）须在 Bazel 规则加 const_eval = True（来源：GUIDE §Setting up a crate，口径转述档）。
+// const LIMIT: usize = 1024;
+
+// V5 值出作用域：Rust 中值出作用域自动 drop；Rattle 线性类型（默认）的值必须被恰好消费一次，直接出作用域是编译错误，改法=给类型加 #[derive(Drop)]（来源：GUIDE §Types are linear unless they implement `Drop`，口径转述档）。
+// #[derive(Drop)]
+// struct Pause { is_over: bool }
+
+// V6 借用：& 不可变借用与 &mut 可变借用两侧同形（签名逐字取自 vec-lib.rt at）；合约子句里用 x.now 指向当前值、&mut 侧用 x.old/x.new 表达调用前与借用结束时的数学值（来源：vec-lib.rt 签名逐字档 + GUIDE §Contracts，口径转述档）。
+// pub fn at(&self, index: usize) -> &T

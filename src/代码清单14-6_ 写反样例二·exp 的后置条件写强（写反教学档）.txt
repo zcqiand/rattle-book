@@ -1,0 +1,5 @@
+pub fn exp(x: f32) -> f32
+    ensures { result ≡ specs.elementary.exp x }
+{
+    x.exp()
+}

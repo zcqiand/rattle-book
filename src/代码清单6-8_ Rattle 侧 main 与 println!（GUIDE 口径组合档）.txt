@@ -1,0 +1,8 @@
+// 组合依据（来源：GUIDE §Contracts，口径转述档）：用 println! 的 main 必须 unconfined，因此不能 total、不能带 ensures；Rust 方言 crate 默认 unconfined，纯 Rattle 件须显式标注。
+#[unconfined]
+fn main() {
+    // 主体与清单 6-7 逐行同形，唯一的差异是这行 #[unconfined] 属性标注。
+    println!("Hello, Rattle!");
+    let sum = 2 + 3;
+    println!("2 + 3 = {sum}");
+}

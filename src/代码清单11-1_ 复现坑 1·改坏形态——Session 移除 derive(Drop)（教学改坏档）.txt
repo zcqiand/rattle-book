@@ -1,0 +1,16 @@
+// 改坏点：相比第 7 章清单 7-2 删去了 struct Session 顶部的 #[derive(Drop)] 一行，
+// 代码行（字段与函数体语句）逐字保留，注释按本档题注重写
+// 口径来源：GUIDE「Types are linear unless they implement Drop」小节——类型默认线性，
+// 线性值必须被恰好消费一次，放任值离开作用域属于编译错误；
+// 本档保留缺标注形态，用于复现「自定义 struct 忘加 derive(Drop)」这一坑的原貌
+struct Session {
+    name: String,
+    active: bool,
+}
+
+fn start_session(name: String) {
+    let session = Session {
+        name,
+        active: true,
+    };
+}

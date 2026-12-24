@@ -1,0 +1,6 @@
+    #[total]
+    pub fn at(&self, index: usize) -> &T
+        ensures { specs.IsAt self.now index result.now }
+    {
+        unsafe { &*self.buffer.as_ptr().add(index) }
+    }

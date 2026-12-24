@@ -1,0 +1,1 @@
+bazel fetch //... --distdir=/root/book032/distdir

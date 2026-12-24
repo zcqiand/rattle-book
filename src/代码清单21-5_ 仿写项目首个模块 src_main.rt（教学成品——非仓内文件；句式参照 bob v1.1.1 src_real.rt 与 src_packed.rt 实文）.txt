@@ -1,0 +1,14 @@
+// myproj 的第一个模块：版本号三件套。
+// 刻意不含任何运算：plain Rattle 里 f64 的每个 + - * / 都要求一个「结果不是 NaN」的
+// 证明（bob src/real.rt 头注释口径，第 20 章已读）。首个模块只立结构，证明目标从零开始。
+
+pub struct Version {
+    pub major: u32,
+    pub minor: u32,
+    pub patch: u32,
+}
+
+/// 三个字段一次到位；const 句式同 bob src/real.rt 的 pub const fn rl。
+pub const fn version(major: u32, minor: u32, patch: u32) -> Version {
+    Version { major, minor, patch }
+}

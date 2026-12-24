@@ -1,0 +1,12 @@
+impl Expr {
+    /// It recurses, so the compiler never calls it.
+    pub fn eval(&self) -> u64
+        ensures { word result ≡ twin.eval self.now }
+    {
+        match self {
+            Expr::Const(n) => n.cast_unsigned(),
+            Expr::Un(op, operand) => op.eval(operand.eval()),
+            Expr::Bin(op, left, right) => op.eval(left.eval(), right.eval()),
+        }
+    }
+}

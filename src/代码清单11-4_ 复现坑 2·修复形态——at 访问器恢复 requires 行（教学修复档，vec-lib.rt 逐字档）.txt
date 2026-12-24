@@ -1,0 +1,10 @@
+// 修复点：恢复 requires { index < length self.now } 一行，合约两行与 unsafe 函数体
+// 均与官方 vec-lib.rt 逐字一致；证明义务重新落到每个调用方，调用方须先证下标在界内
+// 口径来源：GUIDE「Operators need proofs」小节
+    #[total]
+    pub fn at(&self, index: usize) -> &T
+        requires { index < length self.now }
+        ensures { specs.IsAt self.now index result.now }
+    {
+        unsafe { &*self.buffer.as_ptr().add(index) }
+    }

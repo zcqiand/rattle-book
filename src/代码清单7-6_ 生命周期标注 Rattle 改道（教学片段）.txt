@@ -1,0 +1,6 @@
+// Rattle 的签名不出现生命周期参数：借用检查器按路径分别跟踪 loan，
+// 两个分支各自返回各自的借用，互不阻塞；
+// 函数不带合约子句，含义是没有未定义行为，但允许 panic 或不返回
+fn longer(a: &String, b: &String) -> &String {
+    if a.len() > b.len() { a } else { b }
+}

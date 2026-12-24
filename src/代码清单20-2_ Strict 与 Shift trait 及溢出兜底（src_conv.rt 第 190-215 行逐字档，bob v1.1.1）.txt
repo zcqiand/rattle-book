@@ -1,0 +1,26 @@
+/// Integer arithmetic that panics on overflow, as Rust's does in a debug build. Bob uses it where a
+/// sum's bound depends on the input (a count of faces, a vertex index), and proves every other.
+pub trait Strict {
+    fn plus(self, other: Self) -> Self;
+    fn minus(self, other: Self) -> Self;
+    fn times(self, other: Self) -> Self;
+    /// `self % other`, which panics when `other` is 0.
+    fn modulo(self, other: Self) -> Self;
+    /// `self / other`, which panics when `other` is 0.
+    fn over(self, other: Self) -> Self;
+    /// One more, by a call. A loop with a call is not unrolled, which saves a kilobyte in many of the
+    /// loops that are not hot.
+    fn up(self) -> Self;
+}
+
+/// Shifts that panic when the count is past the width, as Rust's do in a debug build.
+pub trait Shift {
+    fn lsh(self, n: u32) -> Self;
+    fn rsh(self, n: u32) -> Self;
+}
+
+#[cold]
+#[inline(never)]
+fn overflow() -> ! {
+    panic!("arithmetic overflow")
+}

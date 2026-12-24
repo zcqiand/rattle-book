@@ -1,0 +1,6 @@
+/// The vector gets back whatever the caller leaves behind the reference.
+#[total]
+pub fn at_mut(&mut self, index: usize) -> &mut T
+    requires { index < length self.old }
+    ensures is_element { specs.IsAt self.old index result.old }
+    ensures writes_back { self.new ≡ specs.set self.old index result.new }

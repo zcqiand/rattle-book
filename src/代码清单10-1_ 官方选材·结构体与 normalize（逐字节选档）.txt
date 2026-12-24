@@ -1,0 +1,12 @@
+#[derive(Debug)]
+struct WordCount {
+    word: String,
+    count: usize,
+}
+
+fn normalize(word: &str) -> String {
+    word.chars()
+        .filter(|c| c.is_alphabetic())
+        .collect::<String>()
+        .to_lowercase()
+}

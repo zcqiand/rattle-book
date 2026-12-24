@@ -1,0 +1,7 @@
+#![total]
+
+pub fn exp(x: f32) -> f32
+    ensures { specs.Nearest (specs.elementary.exp x) result }
+{
+    x.exp()
+}

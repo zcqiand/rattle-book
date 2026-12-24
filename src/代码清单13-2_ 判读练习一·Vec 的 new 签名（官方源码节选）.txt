@@ -1,0 +1,3 @@
+#[total]
+pub fn new() -> Vec<T>
+    ensures { result ≡ [] }

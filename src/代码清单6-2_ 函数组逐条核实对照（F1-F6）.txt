@@ -1,0 +1,13 @@
+// F1 函数定义：Rust 函数写法 + 合约子句；本例主体与子句逐字转录 GUIDE §Contracts 的 max 例（逐字档）。
+#[total]
+pub fn max(x: u8, y: u8) -> u8
+    ensures { result ≡ specs.larger x y }
+{
+    if x < y { y } else { x }
+}
+
+// F2 可见性 pub：两侧同形（来源：vec-lib.rt 的 pub fn new / pub fn push / pub fn at，逐字档）。
+// F3 合约子句位置：requires/ensures 写在函数签名与函数体之间；花括号内是 AnTT 命题、永不运行；AnTT 调用函数不带括号，specs.larger x y 即 specs::larger(x, y)（来源：GUIDE §Contracts，口径转述档）。
+// F4 合约属性档位：#[never_panics] 不 panic；#[total] 不 panic、无 IO；无线程被饿死（starvation）时保证终止；#[unconfined] 可退出进程、可任意 IO；#[partial] 退出 crate 级默认；crate 级默认用 #![total] 或 #![never_panics]（rounding-lib.rt 文件头即 #![total]，逐字档；档位语义来源：GUIDE §Contracts 子句表，口径转述档）。
+// F5 main 与 println!：用 println! 的 main 必须 unconfined，因此不能 total、不能带 ensures；Rust 方言 crate 默认 unconfined（来源：GUIDE §Contracts，口径转述档）。
+// F6 单态化可选：编译器可只把泛型函数编译一次、运行期传入类型的尺寸与方法，类似 Swift；单态化只是优化，函数对满足 bounds 的每个类型只验证一次（来源：GUIDE §Monomorphization is optional，口径转述档）。

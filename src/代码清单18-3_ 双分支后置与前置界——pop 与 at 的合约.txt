@@ -1,0 +1,23 @@
+impl Vec<u8> {
+    // 空则 None，非空弹出并归还末元素
+    #[total]
+    pub fn pop(&mut self) -> Option<u8>
+        ensures if_empty { result ≡ None → (self.old ≡ []) × (self.new ≡ []) }
+        ensures otherwise_last { (last : u8) → result ≡ Some last → self.old ≡ self.new ++ [ last ] }
+    {
+        if self.len == 0 {
+            return None;
+        }
+        self.len -= 1;
+        Some(unsafe { ptr::read(self.buffer.as_ptr().add(self.len)) })
+    }
+
+    // 下标须在界内，所指即模型该位元素
+    #[total]
+    pub fn at(&self, index: usize) -> &u8
+        requires { index < length self.now }
+        ensures { specs.IsAt self.now index result.now }
+    {
+        unsafe { &*self.buffer.as_ptr().add(index) }
+    }
+}

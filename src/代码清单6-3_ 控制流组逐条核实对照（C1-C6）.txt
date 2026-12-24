@@ -1,0 +1,18 @@
+// C1 条件分支 if/else：两侧同形，表达式化写法逐字取自 GUIDE §Contracts 的 max 函数体（逐字档）。
+if x < y { y } else { x }
+
+// C2 模式匹配 match：语言具备 pattern matching，两侧同形；示例见 wf-main.rt count_words 对 Option 的 match（Some(entry) => .., None => ..），该文件为 Rust 方言件（来源：wf-main.rt，逐字档）。
+
+// C3 while 循环：循环体逐字取自 vec-lib.rt clone 函数体；Rattle 下证终止需给循环 measure、证循环性质需循环不变量，两者都写于 proofs/Invariants.antt（来源：vec-lib.rt 逐字档 + GUIDE §Proofs 末段，口径转述档）。
+let mut index = 0;
+while index != len {
+    let element = T::clone(self.at(index));
+    unsafe { ptr::write(buffer.as_ptr().add(index), element) };
+    index += 1;
+}
+
+// C4 算术运算符义务：+ - * 与一元 - 各产生「不溢出」证明义务；/ % 要求除数非零且商不溢出；<< >> 要求移位位数非负且小于 a 的位宽；要回绕语义改用 wrapping_add 等方法（来源：GUIDE §Operators need proofs 表，口径转述档）。
+
+// C5 索引与切片义务：a[i] 需证 i 在界内；&a[i..j] 需证范围在界内且（对字符串）落在字符边界上；惯用改道路线=带 requires 前置条件的访问器，见 vec-lib.rt 的 at：requires { index < length self.now }（来源：GUIDE §Operators need proofs 表 + vec-lib.rt，口径转述档）。
+
+// C6 panic 语义：panic 以 SIGILL 直接终止进程、不运行任何析构函数；栈溢出以 SIGTRAP 静默杀死进程；对照 Rust 默认 unwind 展开、逐层跑析构（来源：GUIDE §Panics abort，口径转述档）。

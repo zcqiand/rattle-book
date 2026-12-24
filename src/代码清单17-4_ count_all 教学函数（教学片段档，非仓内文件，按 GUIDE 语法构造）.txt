@@ -1,0 +1,17 @@
+// 计数不取元素值，内层只按下标前进；若改走逐元素取值，按 vec-lib.rt 的 at 合约核对界内。
+fn count_all(grid: &[Vec<u32>]) -> u32 {
+    let mut total = 0;
+    let mut outer_index = 0;
+    let rows = grid.len();
+    while outer_index != rows {
+        let row = &grid[outer_index];
+        let mut inner_index = 0;
+        let columns = row.len();
+        while inner_index != columns {
+            total += 1;
+            inner_index += 1;
+        }
+        outer_index += 1;
+    }
+    total
+}

@@ -1,0 +1,17 @@
+fn symbols(literals: &Code, distances: &Code, mut out: Vec<u8>, input: &mut Bits) -> Option<Vec<u8>>
+    ensures { result leaving input.new ≡ twin.symbols literals.now distances.now out input.old }
+{
+    loop {
+        let s = literals.symbol(input)?;
+        if s < 256 {
+            out.push(s as u8);
+        } else if s == 256 {
+            return Some(out);
+        } else {
+            let len = match_length(s, input)?;
+            let distance = match_distance(distances.symbol(input)?, input)?;
+            require(distance <= out.len())?;
+            copy_back(len, distance, &mut out);
+        }
+    }
+}

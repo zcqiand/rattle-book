@@ -1,0 +1,794 @@
+[
+  {
+    "title": "代码清单2-1: rattle 源码 tarball 下载、推送与落位",
+    "lang": "bash",
+    "chapter_file": "chapter-002.md",
+    "line": 47,
+    "extracted_file": "src\\代码清单2-1_ rattle 源码 tarball 下载、推送与落位.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单2-3: Bazel 9.3.1 装机、校验与版本回执",
+    "lang": "bash",
+    "chapter_file": "chapter-002.md",
+    "line": 85,
+    "extracted_file": "src\\代码清单2-3_ Bazel 9.3.1 装机、校验与版本回执.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单2-5: 五件 rules tarball 预置与逐件比对",
+    "lang": "bash",
+    "chapter_file": "chapter-002.md",
+    "line": 142,
+    "extracted_file": "src\\代码清单2-5_ 五件 rules tarball 预置与逐件比对.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单2-6: bob 1.1.1 校验与版本回执",
+    "lang": "bash",
+    "chapter_file": "chapter-002.md",
+    "line": 227,
+    "extracted_file": "src\\代码清单2-6_ bob 1.1.1 校验与版本回执.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单4-1: 实验 target 的 BUILD.bazel（教学片段）",
+    "lang": "starlark",
+    "chapter_file": "chapter-004.md",
+    "line": 82,
+    "extracted_file": "src\\代码清单4-1_ 实验 target 的 BUILD.bazel（教学片段）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单4-2: 实验 target 的 src/main.rt（教学片段）",
+    "lang": "rattle",
+    "chapter_file": "chapter-004.md",
+    "line": 95,
+    "extracted_file": "src\\代码清单4-2_ 实验 target 的 src_main.rt（教学片段）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单4-3: distdir 预置下的依赖拉取",
+    "lang": "bash",
+    "chapter_file": "chapter-004.md",
+    "line": 141,
+    "extracted_file": "src\\代码清单4-3_ distdir 预置下的依赖拉取.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单6-1: 变量组逐条核实对照（V1-V6）",
+    "lang": "rattle",
+    "chapter_file": "chapter-006.md",
+    "line": 27,
+    "extracted_file": "src\\代码清单6-1_ 变量组逐条核实对照（V1-V6）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单6-2: 函数组逐条核实对照（F1-F6）",
+    "lang": "rattle",
+    "chapter_file": "chapter-006.md",
+    "line": 62,
+    "extracted_file": "src\\代码清单6-2_ 函数组逐条核实对照（F1-F6）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单6-3: 控制流组逐条核实对照（C1-C6）",
+    "lang": "rattle",
+    "chapter_file": "chapter-006.md",
+    "line": 96,
+    "extracted_file": "src\\代码清单6-3_ 控制流组逐条核实对照（C1-C6）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单6-4: 类型组逐条核实对照（T1-T7）",
+    "lang": "rattle",
+    "chapter_file": "chapter-006.md",
+    "line": 135,
+    "extracted_file": "src\\代码清单6-4_ 类型组逐条核实对照（T1-T7）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单6-5: Rust 侧裸索引函数（原样）",
+    "lang": "rust",
+    "chapter_file": "chapter-006.md",
+    "line": 169,
+    "extracted_file": "src\\代码清单6-5_ Rust 侧裸索引函数（原样）.rs",
+    "source": null
+  },
+  {
+    "title": "代码清单6-6: Rattle 侧裸索引改道——at 访问器（vec-lib.rt 逐字转录档）",
+    "lang": "rattle",
+    "chapter_file": "chapter-006.md",
+    "line": 180,
+    "extracted_file": "src\\代码清单6-6_ Rattle 侧裸索引改道——at 访问器（vec-lib.rt 逐字转录档）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单6-7: Rust 侧 main 与 println!（原样）",
+    "lang": "rust",
+    "chapter_file": "chapter-006.md",
+    "line": 195,
+    "extracted_file": "src\\代码清单6-7_ Rust 侧 main 与 println!（原样）.rs",
+    "source": null
+  },
+  {
+    "title": "代码清单6-8: Rattle 侧 main 与 println!（GUIDE 口径组合档）",
+    "lang": "rattle",
+    "chapter_file": "chapter-006.md",
+    "line": 206,
+    "extracted_file": "src\\代码清单6-8_ Rattle 侧 main 与 println!（GUIDE 口径组合档）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单6-9: Rust 侧值出作用域（原样）",
+    "lang": "rust",
+    "chapter_file": "chapter-006.md",
+    "line": 221,
+    "extracted_file": "src\\代码清单6-9_ Rust 侧值出作用域（原样）.rs",
+    "source": null
+  },
+  {
+    "title": "代码清单6-10: Rattle 侧值出作用域——derive(Drop)（GUIDE Pause 例逐字转录档）",
+    "lang": "rattle",
+    "chapter_file": "chapter-006.md",
+    "line": 232,
+    "extracted_file": "src\\代码清单6-10_ Rattle 侧值出作用域——derive(Drop)（GUIDE Pause 例逐字转录档）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单7-1: 移动语义 Rust 原样（教学片段）",
+    "lang": "rust",
+    "chapter_file": "chapter-007.md",
+    "line": 41,
+    "extracted_file": "src\\代码清单7-1_ 移动语义 Rust 原样（教学片段）.rs",
+    "source": null
+  },
+  {
+    "title": "代码清单7-2: 移动语义 Rattle 改道（教学片段）",
+    "lang": "rattle",
+    "chapter_file": "chapter-007.md",
+    "line": 59,
+    "extracted_file": "src\\代码清单7-2_ 移动语义 Rattle 改道（教学片段）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单7-3: 借用参数 Rust 原样（教学片段）",
+    "lang": "rust",
+    "chapter_file": "chapter-007.md",
+    "line": 91,
+    "extracted_file": "src\\代码清单7-3_ 借用参数 Rust 原样（教学片段）.rs",
+    "source": null
+  },
+  {
+    "title": "代码清单7-4: 借用参数 Rattle 改道（教学片段）",
+    "lang": "rattle",
+    "chapter_file": "chapter-007.md",
+    "line": 101,
+    "extracted_file": "src\\代码清单7-4_ 借用参数 Rattle 改道（教学片段）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单7-5: 生命周期标注 Rust 原样（教学片段）",
+    "lang": "rust",
+    "chapter_file": "chapter-007.md",
+    "line": 124,
+    "extracted_file": "src\\代码清单7-5_ 生命周期标注 Rust 原样（教学片段）.rs",
+    "source": null
+  },
+  {
+    "title": "代码清单7-6: 生命周期标注 Rattle 改道（教学片段）",
+    "lang": "rattle",
+    "chapter_file": "chapter-007.md",
+    "line": 135,
+    "extracted_file": "src\\代码清单7-6_ 生命周期标注 Rattle 改道（教学片段）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单8-1: logstat 的 Cargo.toml（教学片段）",
+    "lang": "rust",
+    "chapter_file": "chapter-008.md",
+    "line": 64,
+    "extracted_file": "src\\代码清单8-1_ logstat 的 Cargo.toml（教学片段）.rs",
+    "source": null
+  },
+  {
+    "title": "代码清单8-2: logstat 的 src/record.rs（教学片段）",
+    "lang": "rust",
+    "chapter_file": "chapter-008.md",
+    "line": 77,
+    "extracted_file": "src\\代码清单8-2_ logstat 的 src_record.rs（教学片段）.rs",
+    "source": null
+  },
+  {
+    "title": "代码清单8-3: logstat 的 src/stats.rs（教学片段）",
+    "lang": "rust",
+    "chapter_file": "chapter-008.md",
+    "line": 110,
+    "extracted_file": "src\\代码清单8-3_ logstat 的 src_stats.rs（教学片段）.rs",
+    "source": null
+  },
+  {
+    "title": "代码清单8-4: logstat 的 src/main.rs（教学片段）",
+    "lang": "rust",
+    "chapter_file": "chapter-008.md",
+    "line": 157,
+    "extracted_file": "src\\代码清单8-4_ logstat 的 src_main.rs（教学片段）.rs",
+    "source": null
+  },
+  {
+    "title": "代码清单8-5: record/BUILD.bazel（教学片段，非官方样例）",
+    "lang": "starlark",
+    "chapter_file": "chapter-008.md",
+    "line": 220,
+    "extracted_file": "src\\代码清单8-5_ record_BUILD.bazel（教学片段，非官方样例）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单8-6: stats/BUILD.bazel（教学片段，非官方样例）",
+    "lang": "starlark",
+    "chapter_file": "chapter-008.md",
+    "line": 231,
+    "extracted_file": "src\\代码清单8-6_ stats_BUILD.bazel（教学片段，非官方样例）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单8-7: app/BUILD.bazel（教学片段，非官方样例）",
+    "lang": "starlark",
+    "chapter_file": "chapter-008.md",
+    "line": 242,
+    "extracted_file": "src\\代码清单8-7_ app_BUILD.bazel（教学片段，非官方样例）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单8-8: record/src/lib.rt（教学片段）",
+    "lang": "rattle",
+    "chapter_file": "chapter-008.md",
+    "line": 255,
+    "extracted_file": "src\\代码清单8-8_ record_src_lib.rt（教学片段）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单8-9: stats/src/lib.rt（教学片段）",
+    "lang": "rattle",
+    "chapter_file": "chapter-008.md",
+    "line": 290,
+    "extracted_file": "src\\代码清单8-9_ stats_src_lib.rt（教学片段）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单8-10: app/src/main.rt（教学片段）",
+    "lang": "rattle",
+    "chapter_file": "chapter-008.md",
+    "line": 339,
+    "extracted_file": "src\\代码清单8-10_ app_src_main.rt（教学片段）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单9-1: u8 饱和加法的合约词汇表（specs/Lib.antt）",
+    "lang": "antt",
+    "chapter_file": "chapter-009.md",
+    "line": 71,
+    "extracted_file": "src\\代码清单9-1_ u8 饱和加法的合约词汇表（specs_Lib.antt）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单9-2: u8 饱和加法的实现与合约（src/lib.rt）",
+    "lang": "rattle",
+    "chapter_file": "chapter-009.md",
+    "line": 84,
+    "extracted_file": "src\\代码清单9-2_ u8 饱和加法的实现与合约（src_lib.rt）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单9-3: 默认 tactic（proofs/Lib.antt）",
+    "lang": "antt",
+    "chapter_file": "chapter-009.md",
+    "line": 100,
+    "extracted_file": "src\\代码清单9-3_ 默认 tactic（proofs_Lib.antt）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单9-4: GUIDE〈Setting up a crate〉节的 rattle_binary 范例（BUILD.bazel）",
+    "lang": "starlark",
+    "chapter_file": "chapter-009.md",
+    "line": 108,
+    "extracted_file": "src\\代码清单9-4_ GUIDE〈Setting up a crate〉节的 rattle_binary 范例（BUILD.bazel）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单10-1: 官方选材·结构体与 normalize（逐字节选档）",
+    "lang": "rattle",
+    "chapter_file": "chapter-010.md",
+    "line": 48,
+    "extracted_file": "src\\代码清单10-1_ 官方选材·结构体与 normalize（逐字节选档）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单10-2: 官方选材·count_words（逐字节选档）",
+    "lang": "rattle",
+    "chapter_file": "chapter-010.md",
+    "line": 67,
+    "extracted_file": "src\\代码清单10-2_ 官方选材·count_words（逐字节选档）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单10-3: 改道示范·count_words 正式形态（教学改写档）",
+    "lang": "rattle",
+    "chapter_file": "chapter-010.md",
+    "line": 125,
+    "extracted_file": "src\\代码清单10-3_ 改道示范·count_words 正式形态（教学改写档）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单10-4: 合约集·模型与两个合约函数（教学片段）",
+    "lang": "rattle",
+    "chapter_file": "chapter-010.md",
+    "line": 170,
+    "extracted_file": "src\\代码清单10-4_ 合约集·模型与两个合约函数（教学片段）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单10-5: proofs/Lib.antt 默认策略（GUIDE 逐字档）",
+    "lang": "antt",
+    "chapter_file": "chapter-010.md",
+    "line": 209,
+    "extracted_file": "src\\代码清单10-5_ proofs_Lib.antt 默认策略（GUIDE 逐字档）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单11-1: 复现坑 1·改坏形态——Session 移除 derive(Drop)（教学改坏档）",
+    "lang": "rattle",
+    "chapter_file": "chapter-011.md",
+    "line": 54,
+    "extracted_file": "src\\代码清单11-1_ 复现坑 1·改坏形态——Session 移除 derive(Drop)（教学改坏档）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单11-2: 复现坑 1·修复形态——恢复 derive(Drop)（教学修复档）",
+    "lang": "rattle",
+    "chapter_file": "chapter-011.md",
+    "line": 79,
+    "extracted_file": "src\\代码清单11-2_ 复现坑 1·修复形态——恢复 derive(Drop)（教学修复档）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单11-3: 复现坑 2·改坏形态——at 访问器删去 requires 行（教学改坏档，基于官方 vec-lib.rt）",
+    "lang": "rattle",
+    "chapter_file": "chapter-011.md",
+    "line": 106,
+    "extracted_file": "src\\代码清单11-3_ 复现坑 2·改坏形态——at 访问器删去 requires 行（教学改坏档，基于官方 vec-lib.rt）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单11-4: 复现坑 2·修复形态——at 访问器恢复 requires 行（教学修复档，vec-lib.rt 逐字档）",
+    "lang": "rattle",
+    "chapter_file": "chapter-011.md",
+    "line": 125,
+    "extracted_file": "src\\代码清单11-4_ 复现坑 2·修复形态——at 访问器恢复 requires 行（教学修复档，vec-lib.rt 逐字档）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单11-5: 复现坑 7·改坏形态——add_word 删去 ensures 行（教学改坏档，基于第 7 章清单 7-4）",
+    "lang": "rattle",
+    "chapter_file": "chapter-011.md",
+    "line": 144,
+    "extracted_file": "src\\代码清单11-5_ 复现坑 7·改坏形态——add_word 删去 ensures 行（教学改坏档，基于第 7 章清单 7-4）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单11-6: 复现坑 7·修复形态——add_word 恢复 ensures 行（教学修复档）",
+    "lang": "rattle",
+    "chapter_file": "chapter-011.md",
+    "line": 163,
+    "extracted_file": "src\\代码清单11-6_ 复现坑 7·修复形态——add_word 恢复 ensures 行（教学修复档）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单13-1: Vec 的 at_mut 签名（官方源码·逐字节选档）",
+    "lang": "rattle",
+    "chapter_file": "chapter-013.md",
+    "line": 15,
+    "extracted_file": "src\\代码清单13-1_ Vec 的 at_mut 签名（官方源码·逐字节选档）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单13-2: 判读练习一·Vec 的 new 签名（官方源码节选）",
+    "lang": "rattle",
+    "chapter_file": "chapter-013.md",
+    "line": 123,
+    "extracted_file": "src\\代码清单13-2_ 判读练习一·Vec 的 new 签名（官方源码节选）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单13-3: 判读练习二·Vec 的 at 签名（官方源码节选）",
+    "lang": "rattle",
+    "chapter_file": "chapter-013.md",
+    "line": 135,
+    "extracted_file": "src\\代码清单13-3_ 判读练习二·Vec 的 at 签名（官方源码节选）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单13-4: 判读练习三·Vec 的 pop 双子句签名（官方源码节选）",
+    "lang": "rattle",
+    "chapter_file": "chapter-013.md",
+    "line": 148,
+    "extracted_file": "src\\代码清单13-4_ 判读练习三·Vec 的 pop 双子句签名（官方源码节选）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单14-1: 阶段一·初等函数族的无合约形态",
+    "lang": "rattle",
+    "chapter_file": "chapter-014.md",
+    "line": 65,
+    "extracted_file": "src\\代码清单14-1_ 阶段一·初等函数族的无合约形态.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单14-2: 阶段二·exp 的第一个合约",
+    "lang": "rattle",
+    "chapter_file": "chapter-014.md",
+    "line": 120,
+    "extracted_file": "src\\代码清单14-2_ 阶段二·exp 的第一个合约.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单14-3: 阶段二·后置条件补齐：exp2、ln 与两个修补函数",
+    "lang": "rattle",
+    "chapter_file": "chapter-014.md",
+    "line": 138,
+    "extracted_file": "src\\代码清单14-3_ 阶段二·后置条件补齐：exp2、ln 与两个修补函数.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单14-4: 阶段二·sin 写下第一个前置条件",
+    "lang": "rattle",
+    "chapter_file": "chapter-014.md",
+    "line": 179,
+    "extracted_file": "src\\代码清单14-4_ 阶段二·sin 写下第一个前置条件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单14-5: 写反样例一·at 的前置条件写弱（写反教学档）",
+    "lang": "rattle",
+    "chapter_file": "chapter-014.md",
+    "line": 198,
+    "extracted_file": "src\\代码清单14-5_ 写反样例一·at 的前置条件写弱（写反教学档）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单14-6: 写反样例二·exp 的后置条件写强（写反教学档）",
+    "lang": "rattle",
+    "chapter_file": "chapter-014.md",
+    "line": 211,
+    "extracted_file": "src\\代码清单14-6_ 写反样例二·exp 的后置条件写强（写反教学档）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单15-1: max 函数与合约（GUIDE 逐字档）",
+    "lang": "rattle",
+    "chapter_file": "chapter-015.md",
+    "line": 17,
+    "extracted_file": "src\\代码清单15-1_ max 函数与合约（GUIDE 逐字档）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单15-2: max 的证明文件核心（GUIDE 节选档，节选自证明文件，省略文件头与 import 行）",
+    "lang": "antt",
+    "chapter_file": "chapter-015.md",
+    "line": 30,
+    "extracted_file": "src\\代码清单15-2_ max 的证明文件核心（GUIDE 节选档，节选自证明文件，省略文件头与 import 行）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单15-3: normalize（wf-main.rt 逐字节选档）",
+    "lang": "rattle",
+    "chapter_file": "chapter-015.md",
+    "line": 63,
+    "extracted_file": "src\\代码清单15-3_ normalize（wf-main.rt 逐字节选档）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单15-4: count_words（wf-main.rt 逐字节选档）",
+    "lang": "rattle",
+    "chapter_file": "chapter-015.md",
+    "line": 98,
+    "extracted_file": "src\\代码清单15-4_ count_words（wf-main.rt 逐字节选档）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单15-5: 自测段 B 的 first（教学片段档，非仓内文件）",
+    "lang": "rattle",
+    "chapter_file": "chapter-015.md",
+    "line": 143,
+    "extracted_file": "src\\代码清单15-5_ 自测段 B 的 first（教学片段档，非仓内文件）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单16-1: 段一坏合约 at（改自 vec-lib.rt 的 at 函数，删去 requires 子句，教学化推演档）",
+    "lang": "rattle",
+    "chapter_file": "chapter-016.md",
+    "line": 17,
+    "extracted_file": "src\\代码清单16-1_ 段一坏合约 at（改自 vec-lib.rt 的 at 函数，删去 requires 子句，教学化推演档）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单16-2: 段二坏合约 sin（改自 rounding-lib.rt 的 sin 函数，删去 requires 子句，教学化推演档）",
+    "lang": "rattle",
+    "chapter_file": "chapter-016.md",
+    "line": 30,
+    "extracted_file": "src\\代码清单16-2_ 段二坏合约 sin（改自 rounding-lib.rt 的 sin 函数，删去 requires 子句，教学化推演档）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单16-3: 段三坏合约 max（改自 GUIDE 合约一节 max 函数，ensures 改为 result ≡ y，教学化推演档）",
+    "lang": "rattle",
+    "chapter_file": "chapter-016.md",
+    "line": 43,
+    "extracted_file": "src\\代码清单16-3_ 段三坏合约 max（改自 GUIDE 合约一节 max 函数，ensures 改为 result ≡ y，教学化推演档）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单16-4: 段四坏合约 listed（改自 rounding-lib.rt 的 listed 函数，ensures 改为调用 Rattle 函数，教学化推演档）",
+    "lang": "rattle",
+    "chapter_file": "chapter-016.md",
+    "line": 56,
+    "extracted_file": "src\\代码清单16-4_ 段四坏合约 listed（改自 rounding-lib.rt 的 listed 函数，ensures 改为调用 Rattle 函数，教学化推演档）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单16-5: 段五坏合约 len（改自 vec-lib.rt 的 len 函数，删去 ensures 子句，官方口径转述档）",
+    "lang": "rattle",
+    "chapter_file": "chapter-016.md",
+    "line": 70,
+    "extracted_file": "src\\代码清单16-5_ 段五坏合约 len（改自 vec-lib.rt 的 len 函数，删去 ensures 子句，官方口径转述档）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单17-1: Vec 的 Clone impl 与 clone 函数（官方 vec 示例库真值档，逐字转录）",
+    "lang": "rattle",
+    "chapter_file": "chapter-017.md",
+    "line": 31,
+    "extracted_file": "src\\代码清单17-1_ Vec 的 Clone impl 与 clone 函数（官方 vec 示例库真值档，逐字转录）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单17-2: clone 循环的不变量与 measure 补写位置示意（教学化推演档）",
+    "lang": "antt",
+    "chapter_file": "chapter-017.md",
+    "line": 64,
+    "extracted_file": "src\\代码清单17-2_ clone 循环的不变量与 measure 补写位置示意（教学化推演档）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单17-3: sum 教学函数（教学片段档，非仓内文件，按 GUIDE 语法构造）",
+    "lang": "rattle",
+    "chapter_file": "chapter-017.md",
+    "line": 82,
+    "extracted_file": "src\\代码清单17-3_ sum 教学函数（教学片段档，非仓内文件，按 GUIDE 语法构造）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单17-4: count_all 教学函数（教学片段档，非仓内文件，按 GUIDE 语法构造）",
+    "lang": "rattle",
+    "chapter_file": "chapter-017.md",
+    "line": 117,
+    "extracted_file": "src\\代码清单17-4_ count_all 教学函数（教学片段档，非仓内文件，按 GUIDE 语法构造）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单18-1: 类型级不变量与模型的官方范式——Even 类型（官方 GUIDE 真值逐字转录，非仓内验证产物）",
+    "lang": "rattle",
+    "chapter_file": "chapter-018.md",
+    "line": 43,
+    "extracted_file": "src\\代码清单18-1_ 类型级不变量与模型的官方范式——Even 类型（官方 GUIDE 真值逐字转录，非仓内验证产物）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单18-2: 栈的基础三格——new、len 与 push 的合约",
+    "lang": "rattle",
+    "chapter_file": "chapter-018.md",
+    "line": 83,
+    "extracted_file": "src\\代码清单18-2_ 栈的基础三格——new、len 与 push 的合约.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单18-3: 双分支后置与前置界——pop 与 at 的合约",
+    "lang": "rattle",
+    "chapter_file": "chapter-018.md",
+    "line": 126,
+    "extracted_file": "src\\代码清单18-3_ 双分支后置与前置界——pop 与 at 的合约.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单19-3: bob 三档构建目标（bob 1.1.1 README 逐字档）",
+    "lang": "shell",
+    "chapter_file": "chapter-019.md",
+    "line": 71,
+    "extracted_file": "src\\代码清单19-3_ bob 三档构建目标（bob 1.1.1 README 逐字档）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单19-2: 首个渲染示例命令与版本自检（VM 实测，2026-12-24）",
+    "lang": "shell",
+    "chapter_file": "chapter-019.md",
+    "line": 105,
+    "extracted_file": "src\\代码清单19-2_ 首个渲染示例命令与版本自检（VM 实测，2026-12-24）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单20-1: Real 的头注释与定义（src/real.rt 第 1-25 行逐字档，bob v1.1.1）",
+    "lang": "rattle",
+    "chapter_file": "chapter-020.md",
+    "line": 27,
+    "extracted_file": "src\\代码清单20-1_ Real 的头注释与定义（src_real.rt 第 1-25 行逐字档，bob v1.1.1）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单20-2: Strict 与 Shift trait 及溢出兜底（src/conv.rt 第 190-215 行逐字档，bob v1.1.1）",
+    "lang": "rattle",
+    "chapter_file": "chapter-020.md",
+    "line": 65,
+    "extracted_file": "src\\代码清单20-2_ Strict 与 Shift trait 及溢出兜底（src_conv.rt 第 190-215 行逐字档，bob v1.1.1）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单20-3: Put trait 的 ghost 合约与实现（src/math.rt 第 379-395 行逐字档，bob v1.1.1）",
+    "lang": "rattle",
+    "chapter_file": "chapter-020.md",
+    "line": 104,
+    "extracted_file": "src\\代码清单20-3_ Put trait 的 ghost 合约与实现（src_math.rt 第 379-395 行逐字档，bob v1.1.1）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单21-3: 仿写项目 MODULE.bazel（教学成品——非仓内文件；句式参照 bob v1.1.1 MODULE.bazel 实文）",
+    "lang": "starlark",
+    "chapter_file": "chapter-021.md",
+    "line": 116,
+    "extracted_file": "src\\代码清单21-3_ 仿写项目 MODULE.bazel（教学成品——非仓内文件；句式参照 bob v1.1.1 MODULE.bazel 实文）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单21-4: 仿写项目根 BUILD.bazel 三档 target（教学成品——非仓内文件；句式参照 bob v1.1.1 根 BUILD.bazel 实文）",
+    "lang": "starlark",
+    "chapter_file": "chapter-021.md",
+    "line": 135,
+    "extracted_file": "src\\代码清单21-4_ 仿写项目根 BUILD.bazel 三档 target（教学成品——非仓内文件；句式参照 bob v1.1.1 根 BUILD.bazel 实文）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单21-5: 仿写项目首个模块 src/main.rt（教学成品——非仓内文件；句式参照 bob v1.1.1 src/real.rt 与 src/packed.rt 实文）",
+    "lang": "rattle",
+    "chapter_file": "chapter-021.md",
+    "line": 177,
+    "extracted_file": "src\\代码清单21-5_ 仿写项目首个模块 src_main.rt（教学成品——非仓内文件；句式参照 bob v1.1.1 src_real.rt 与 src_packed.rt 实文）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单22-1: 合约先行的 compress 与 decompress 骨架（zip/src/lib.rt 第 7-15、28-50 行改写档，rattle 仓 examples/zlib，commit 3237c14）",
+    "lang": "rattle",
+    "chapter_file": "chapter-022.md",
+    "line": 51,
+    "extracted_file": "src\\代码清单22-1_ 合约先行的 compress 与 decompress 骨架（zip_src_lib.rt 第 7-15、28-50 行改写档，rattle 仓 examples_zlib，commit 3237c14）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单22-2: deflate 与 inflate 的共享合约（common/specs/Claims.antt 第 15-33 行节选档，rattle 仓 examples/zlib，commit 3237c14）",
+    "lang": "antt",
+    "chapter_file": "chapter-022.md",
+    "line": 89,
+    "extracted_file": "src\\代码清单22-2_ deflate 与 inflate 的共享合约（common_specs_Claims.antt 第 15-33 行节选档，rattle 仓 examples_zlib，commit 3237c14）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单22-3: 骨架放行命令链（README.md 第 6-7 行改写档，rattle 仓 examples/zlib，commit 3237c14）",
+    "lang": "sh",
+    "chapter_file": "chapter-022.md",
+    "line": 115,
+    "extracted_file": "src\\代码清单22-3_ 骨架放行命令链（README.md 第 6-7 行改写档，rattle 仓 examples_zlib，commit 3237c14）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单22-4: 参考解码器的 decode 函数（format/src/zlib.rt 第 15-24 行逐字档，rattle 仓 examples/zlib，commit 3237c14）",
+    "lang": "rattle",
+    "chapter_file": "chapter-022.md",
+    "line": 128,
+    "extracted_file": "src\\代码清单22-4_ 参考解码器的 decode 函数（format_src_zlib.rt 第 15-24 行逐字档，rattle 仓 examples_zlib，commit 3237c14）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单22-5: deflate 的符号循环 symbols（format/src/deflate.rt 第 90-106 行逐字档，rattle 仓 examples/zlib，commit 3237c14）",
+    "lang": "rattle",
+    "chapter_file": "chapter-022.md",
+    "line": 147,
+    "extracted_file": "src\\代码清单22-5_ deflate 的符号循环 symbols（format_src_deflate.rt 第 90-106 行逐字档，rattle 仓 examples_zlib，commit 3237c14）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单23-1: render 的签名与合约（examples/ray_tracer/plain/src/lib.rt 节选档）",
+    "lang": "rattle",
+    "chapter_file": "chapter-023.md",
+    "line": 25,
+    "extracted_file": "src\\代码清单23-1_ render 的签名与合约（examples_ray_tracer_plain_src_lib.rt 节选档）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单23-2: radiance 与 first_hit（examples/ray_tracer/plain/src/light.rt 节选档，sunlight 一函数省略）",
+    "lang": "rattle",
+    "chapter_file": "chapter-023.md",
+    "line": 61,
+    "extracted_file": "src\\代码清单23-2_ radiance 与 first_hit（examples_ray_tracer_plain_src_light.rt 节选档，sunlight 一函数省略）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单23-3: 官方 demo 构建与渲染命令（examples/ray_tracer/README.md 原文档）",
+    "lang": "sh",
+    "chapter_file": "chapter-023.md",
+    "line": 158,
+    "extracted_file": "src\\代码清单23-3_ 官方 demo 构建与渲染命令（examples_ray_tracer_README.md 原文档）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单24-1: 定理即合约，interpret 与 compile（src/lib.rt 第 21-37 行逐字档，rattle commit 3237c14）",
+    "lang": "rattle",
+    "chapter_file": "chapter-024.md",
+    "line": 19,
+    "extracted_file": "src\\代码清单24-1_ 定理即合约，interpret 与 compile（src_lib.rt 第 21-37 行逐字档，rattle commit 3237c14）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单24-2: 语言定义，UnOp、BinOp 与 Expr（src/expr.rt 第 9-30 行逐字档，rattle commit 3237c14）",
+    "lang": "rattle",
+    "chapter_file": "chapter-024.md",
+    "line": 41,
+    "extracted_file": "src\\代码清单24-2_ 语言定义，UnOp、BinOp 与 Expr（src_expr.rt 第 9-30 行逐字档，rattle commit 3237c14）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单24-3: 表达式求值的合约与实现，Expr::eval（src/expr.rt 第 60-71 行逐字档，rattle commit 3237c14）",
+    "lang": "rattle",
+    "chapter_file": "chapter-024.md",
+    "line": 68,
+    "extracted_file": "src\\代码清单24-3_ 表达式求值的合约与实现，Expr__eval（src_expr.rt 第 60-71 行逐字档，rattle commit 3237c14）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单24-4: twin 双写，AnTT 侧的算子与解释器（specs/Twins.antt 第 15-33 行逐字档，rattle commit 3237c14）",
+    "lang": "antt",
+    "chapter_file": "chapter-024.md",
+    "line": 85,
+    "extracted_file": "src\\代码清单24-4_ twin 双写，AnTT 侧的算子与解释器（specs_Twins.antt 第 15-33 行逐字档，rattle commit 3237c14）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单24-5: 证明沿编译器结构分解，evaluate 的合约（src/evaluate.rt 第 16-29 行逐字档，rattle commit 3237c14）",
+    "lang": "rattle",
+    "chapter_file": "chapter-024.md",
+    "line": 109,
+    "extracted_file": "src\\代码清单24-5_ 证明沿编译器结构分解，evaluate 的合约（src_evaluate.rt 第 16-29 行逐字档，rattle commit 3237c14）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单24-6: examples 验收命令链（examples/exprc README 命令段逐字档，bazel 只编排）",
+    "lang": "sh",
+    "chapter_file": "chapter-024.md",
+    "line": 128,
+    "extracted_file": "src\\代码清单24-6_ examples 验收命令链（examples_exprc README 命令段逐字档，bazel 只编排）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单24-7: 注入点，binary 的 Sub 分支被改写（改写档：src/evaluate.rt 第 74-89 行基线逐字，仅一处一行改写，rattle commit 3237c14）",
+    "lang": "rattle",
+    "chapter_file": "chapter-024.md",
+    "line": 144,
+    "extracted_file": "src\\代码清单24-7_ 注入点，binary 的 Sub 分支被改写（改写档：src_evaluate.rt 第 74-89 行基线逐字，仅一处一行改写，rattle commit 3237c14）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单24-8: 修复，binary 恢复原映射（src/evaluate.rt 第 74-89 行逐字档，rattle commit 3237c14）",
+    "lang": "rattle",
+    "chapter_file": "chapter-024.md",
+    "line": 175,
+    "extracted_file": "src\\代码清单24-8_ 修复，binary 恢复原映射（src_evaluate.rt 第 74-89 行逐字档，rattle commit 3237c14）.txt",
+    "source": null
+  }
+]

@@ -1,0 +1,9 @@
+#![total]
+
+/// u8 的饱和加法：和超过上限时停在 255，不绕转。
+pub fn saturating_add(x: u8, y: u8) -> u8
+    ensures { result ≡ specs.saturating_add x y }
+{
+    let sum = x.wrapping_add(y);
+    if sum < x { 255 } else { sum }
+}

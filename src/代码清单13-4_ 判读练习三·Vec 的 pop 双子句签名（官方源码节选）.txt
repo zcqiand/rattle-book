@@ -1,0 +1,4 @@
+#[total]
+pub fn pop(&mut self) -> Option<T>
+    ensures if_empty { result ≡ None → (self.old ≡ []) × (self.new ≡ []) }
+    ensures otherwise_last { (last : T) → result ≡ Some last → self.old ≡ self.new ++ [ last ] }

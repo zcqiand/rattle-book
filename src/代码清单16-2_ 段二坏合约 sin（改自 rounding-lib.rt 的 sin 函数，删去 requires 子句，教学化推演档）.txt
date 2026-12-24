@@ -1,0 +1,6 @@
+#[inline]
+pub fn sin(x: f32) -> f32
+    ensures { specs.Nearest (specs.elementary.sin x) result }
+{
+    x.sin()
+}

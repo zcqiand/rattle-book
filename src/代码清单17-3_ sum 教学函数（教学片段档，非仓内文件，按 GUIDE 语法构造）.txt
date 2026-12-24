@@ -1,0 +1,10 @@
+fn sum(values: &[u8]) -> u32 {
+    let len = values.len();
+    let mut acc: u32 = 0;
+    let mut index = 0;
+    while index != len {
+        acc += values[index] as u32;
+        index += 1;
+    }
+    acc
+}

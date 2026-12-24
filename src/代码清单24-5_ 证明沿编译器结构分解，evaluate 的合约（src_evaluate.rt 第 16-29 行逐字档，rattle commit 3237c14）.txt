@@ -1,0 +1,14 @@
+pub fn evaluate(expr: Expr) -> Vec<u8>
+    ensures { Computes result (twin.eval expr) }
+{
+    let mut code = Vec::new();
+    let mut tasks = vec![Task::Visit(expr)];
+    while let Some(task) = tasks.pop() {
+        match task {
+            Task::Visit(part) => visit(&mut tasks, part),
+            Task::Emit(instr) => encode(&mut code, instr),
+        }
+    }
+    tasks.destroy_empty();
+    code
+}

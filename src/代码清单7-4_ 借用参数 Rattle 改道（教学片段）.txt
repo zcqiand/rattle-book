@@ -1,0 +1,8 @@
+// 合约把追加写成等式：借用结束时列表的新值等于旧值末尾接上 word，
+// 调用方证明自己正确时直接引用这条等式即可，不必读函数体
+#[total]
+fn add_word(words: &mut Vec<String>, word: String)
+    ensures { words.new ≡ words.old ++ [ word ] }
+{
+    words.push(word);
+}

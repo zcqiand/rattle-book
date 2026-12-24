@@ -1,0 +1,14 @@
+"""myproj, built by the Rattle compiler.
+
+Rattle is not on the Bazel Central Registry, so this module takes it from a checkout of
+https://github.com/anthropics/rattle. The path below points at that checkout -- the same
+one this project bootstrapped its build/rattle from (a symbolic link is fine, as in bob).
+"""
+
+module(name = "myproj")
+
+bazel_dep(name = "rattle")
+local_path_override(
+    module_name = "rattle",
+    path = "third_party/rattle/rattle",  # 指向读者自举出 build/rattle 的那份 rattle checkout，软链接亦可
+)

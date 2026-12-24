@@ -1,0 +1,8 @@
+// 与清单 6-9 对照：Rattle 线性类型（默认）的值必须被恰好消费一次，绑定后直接出作用域是错误；
+// 给类型加上 #[derive(Drop)] 后，才取得 Rust 的出作用域自动释放（drop）行为。
+// 另一条改道路线：用命名所有字段的解构模式把线性值消费掉（见代码清单6-4 的 T6 条目）。
+// 结构体本体逐字转录自 GUIDE §Types are linear unless they implement `Drop` 的 Pause 例（逐字档）。
+#[derive(Drop)]
+struct Pause {
+    is_over: bool,
+}

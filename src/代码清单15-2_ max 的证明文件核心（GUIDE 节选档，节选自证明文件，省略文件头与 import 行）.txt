@@ -1,0 +1,2 @@
+pub max {l} : needs.max-needs {l}
+max = record { returns = λ known. elim known.if-x-y.branch [ inl way ↦ grind_qf | inr way ↦ grind_qf ] }

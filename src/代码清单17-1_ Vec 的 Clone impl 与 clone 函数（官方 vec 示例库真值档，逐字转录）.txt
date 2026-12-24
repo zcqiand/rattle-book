@@ -1,0 +1,20 @@
+/// It terminates if cloning each element does.
+impl<T: Clone> Clone for Vec<T> {
+    ghost is_clone = { specs.AreClones T-Clone.is_clone };
+
+    fn clone(&self) -> Vec<T>
+        total_if { specs.All self.now λ x. T-Clone.clone-total_if this-call (record { now = x }) }
+        panics_only_if { specs.Any self.now λ x. T-Clone.clone-allows this-call (record { now = x }) panic }
+    {
+        let len = self.len;
+        let buffer = allocate::<T>(len);
+
+        let mut index = 0;
+        while index != len {
+            let element = T::clone(self.at(index));
+            unsafe { ptr::write(buffer.as_ptr().add(index), element) };
+            index += 1;
+        }
+        Vec { buffer, capacity: len, len }
+    }
+}

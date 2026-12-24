@@ -1,0 +1,15 @@
+#[derive(Drop)]
+struct Session {
+    name: String,
+    active: bool,
+}
+
+fn start_session(name: String) {
+    // Rattle 默认线性：类型声明的值必须被恰好消费一次，直接出作用域会报错；
+    // derive(Drop) 把 Session 换成仿射语义，允许值未被消费就离开作用域，
+    // 从而对齐上面 Rust 侧的书写习惯
+    let session = Session {
+        name,
+        active: true,
+    };
+}
