@@ -59,7 +59,6 @@ src/
 └── extracted_code_manifest.json   # 全部清单索引（title/lang/chapter_file/line/extracted_file/source）
 ```
 
-
 ## 配套资源
 
 - 配书代码仓：https://github.com/zcqiand/rattle-book
